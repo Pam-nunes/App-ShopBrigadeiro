@@ -1,0 +1,237 @@
+import { StyleSheet } from "react-native";
+
+export const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    padding: 20,
+    backgroundColor: "#FFF8F0",
+  },
+  containerCentralizado: {
+    flex: 1,
+    padding: 20,
+    justifyContent: "center",
+    backgroundColor: "#FFF8F0",
+  },
+  titulo: {
+    fontSize: 24,
+    fontWeight: "bold",
+    textAlign: "center",
+    marginBottom: 20,
+    color: "#5C2D0E",
+  },
+  label: {
+    fontSize: 14,
+    fontWeight: "bold",
+    marginBottom: 4,
+    color: "#333",
+  },
+  input: {
+    borderWidth: 1,
+    borderColor: "#CCC",
+    borderRadius: 8,
+    padding: 12,
+    marginBottom: 14,
+    fontSize: 15,
+    backgroundColor: "#FFF",
+  },
+  inputArea: {
+    borderWidth: 1,
+    borderColor: "#CCC",
+    borderRadius: 8,
+    padding: 12,
+    marginBottom: 14,
+    fontSize: 15,
+    backgroundColor: "#FFF",
+    height: 100,
+    textAlignVertical: "top",
+  },
+  botao: {
+    backgroundColor: "#5C2D0E",
+    padding: 14,
+    borderRadius: 8,
+    marginTop: 8,
+  },
+  botaoSecundario: {
+    backgroundColor: "#C4622D",
+    padding: 14,
+    borderRadius: 8,
+    marginTop: 8,
+  },
+  botaoContorno: {
+    borderWidth: 1,
+    borderColor: "#5C2D0E",
+    padding: 14,
+    borderRadius: 8,
+    marginTop: 8,
+  },
+  textoBotao: {
+    color: "#FFF",
+    textAlign: "center",
+    fontWeight: "bold",
+    fontSize: 15,
+  },
+  textoBotaoContorno: {
+    color: "#5C2D0E",
+    textAlign: "center",
+    fontWeight: "bold",
+    fontSize: 15,
+  },
+  link: {
+    textAlign: "center",
+    marginTop: 16,
+    color: "#5C2D0E",
+    fontSize: 14,
+  },
+  email: {
+    textAlign: "center",
+    fontSize: 16,
+    marginBottom: 24,
+    color: "#333",
+  },
+  centralizado: {
+    flex: 1,
+    justifyContent: "center",
+    alignItems: "center",
+    backgroundColor: "#FFF8F0",
+  },
+  textoVazio: {
+    textAlign: "center",
+    marginTop: 40,
+    fontSize: 15,
+    color: "#999",
+  },
+  // Cabeçalho
+  cabecalho: {
+    height: 60,
+    backgroundColor: "#5C2D0E",
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    paddingHorizontal: 16,
+  },
+  cabecalhoEspacador: {
+    width: 34,
+  },
+  cabecalhoLogo: {
+    fontSize: 18,
+    fontWeight: "bold",
+    color: "#FFF",
+  },
+  cabecalhoBotaoPerfil: {
+    width: 34,
+    height: 34,
+    borderRadius: 17,
+    backgroundColor: "rgba(255,255,255,0.2)",
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  cabecalhoIconePerfil: {
+    fontSize: 18,
+  },
+  // Card
+  card: {
+    backgroundColor: "#FFF",
+    borderRadius: 8,
+    padding: 16,
+    marginBottom: 14,
+    borderWidth: 1,
+    borderColor: "#E0E0E0",
+  },
+  cardTopo: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
+    marginBottom: 4,
+  },
+  cardTitulo: {
+    fontSize: 16,
+    fontWeight: "bold",
+    color: "#212121",
+    flex: 1,
+  },
+  cardPreco: {
+    fontSize: 16,
+    fontWeight: "bold",
+    color: "#5C2D0E",
+  },
+  cardVendedor: {
+    fontSize: 12,
+    color: "#757575",
+    fontWeight: "600",
+  },
+  cardData: {
+    fontSize: 11,
+    color: "#757575",
+    marginBottom: 8,
+  },
+  cardDescricao: {
+    fontSize: 14,
+    color: "#212121",
+    marginBottom: 12,
+    lineHeight: 20,
+  },
+  cardBotaoComprar: {
+    backgroundColor: "#5C2D0E",
+    paddingVertical: 10,
+    borderRadius: 6,
+    alignItems: "center",
+  },
+  // Filtro
+  filtroContainer: {
+    paddingVertical: 10,
+    backgroundColor: "#FFF",
+    borderBottomWidth: 1,
+    borderBottomColor: "#E0E0E0",
+  },
+  filtroTitulo: {
+    fontSize: 12,
+    fontWeight: "bold",
+    color: "#757575",
+    paddingHorizontal: 16,
+    marginBottom: 6,
+  },
+  filtroScroll: {
+    paddingHorizontal: 16,
+  },
+  filtroItem: {
+    paddingHorizontal: 14,
+    paddingVertical: 6,
+    borderRadius: 20,
+    backgroundColor: "#FFF8F0",
+    marginRight: 8,
+    borderWidth: 1,
+    borderColor: "#E0E0E0",
+  },
+  filtroItemAtivo: {
+    backgroundColor: "#5C2D0E",
+    borderColor: "#5C2D0E",
+  },
+  filtroTexto: {
+    fontSize: 13,
+    color: "#212121",
+  },
+  filtroTextoAtivo: {
+    color: "#FFF",
+    fontWeight: "bold",
+  },
+  // Perfil
+  perfilInfo: {
+    backgroundColor: "#FFF",
+    padding: 20,
+    borderRadius: 8,
+    borderWidth: 1,
+    borderColor: "#E0E0E0",
+    marginBottom: 24,
+    alignItems: "center",
+  },
+  perfilLabel: {
+    fontSize: 13,
+    color: "#757575",
+  },
+  perfilEmail: {
+    fontSize: 16,
+    fontWeight: "bold",
+    color: "#212121",
+    marginTop: 4,
+  },
+});
